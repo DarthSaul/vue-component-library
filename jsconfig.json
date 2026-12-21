@@ -7,5 +7,5 @@
     "module": "ESNext",
     "moduleResolution": "bundler"
   },
-  "include": ["ui/src/**/*"]
+  "include": ["ui/src/**/*", "toast/**/*"]
 }

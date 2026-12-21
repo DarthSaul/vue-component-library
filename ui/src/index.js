@@ -8,6 +8,7 @@ import Input from './components/Input/Input.vue';
 import InputBase from './components/Input/InputBase.vue';
 
 export { Alert, Button, ButtonBase, Card, Dropdown, DropdownBase, Input, InputBase };
+export { CnbToast, ToastService } from '../../toast/index.js';
 export { metaToRows } from './utils/metaToRows.js'
 export { baseProps as ButtonBaseProps, props as ButtonProps } from './components/Button/Button.meta.js'
 export { baseProps as DropdownBaseProps, props as DropdownProps } from './components/Dropdown/Dropdown.meta.js'
