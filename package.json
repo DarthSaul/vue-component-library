@@ -14,7 +14,8 @@
 		"./css/Card": "./styles/src/components/card.scss",
 		"./css/Alert": "./styles/src/components/alert.scss",
 		"./css/Dropdown": "./styles/src/components/dropdown.scss",
-		"./css/Input": "./styles/src/components/input.scss"
+		"./css/Input": "./styles/src/components/input.scss",
+		"./css/Toast": "./styles/src/components/toast.scss"
 	},
 	"files": [
 		"dist",
